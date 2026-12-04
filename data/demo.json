@@ -1,0 +1,86 @@
+{
+  "mode": "test",
+  "source": "Bundled test dataset · anonymous fixture records",
+  "posts": [
+    {
+      "url": "https://example.test/posts/procurement-timing",
+      "author": "Test author A",
+      "date": "2026-11-27",
+      "text": "K12 B2B Sales depends on school procurement timelines. How do you plan pilots around budget approvals and the start of term?",
+      "comment_count": 4,
+      "comments": [
+        {"profile_url": "https://example.test/people/a", "name": "Test commenter A", "role": "School network director", "organization": "Independent school consortium", "location": "Bengaluru, India", "text": "I coordinate shared purchasing across a group of campuses. The headteachers sign off before the board sets the budget."},
+        {"profile_url": "https://example.test/people/b", "name": "Test commenter B", "role": "Former principal and school improvement coach", "location": "Pune, India", "text": "When I ran a secondary campus, we started evaluating classroom products a term before approvals."},
+        {"profile_url": "https://example.test/people/f", "name": "Test commenter F", "role": "Account executive · industrial logistics", "text": "We use this approach to schedule freight contract renewals."},
+        {"profile_url": "https://example.test/people/h", "name": "Test commenter H", "text": "Thanks for sharing this discussion."}
+      ]
+    },
+    {
+      "url": "https://example.test/posts/school-pilots",
+      "author": "Test author B",
+      "date": "2026-11-24",
+      "text": "In K12 B2B Sales, a pilot works when classroom teams know what they need to measure. What evidence helps leaders decide whether to expand?",
+      "comment_count": 4,
+      "comments": [
+        {"profile_url": "https://example.test/people/c", "name": "Test commenter C", "role": "Education consultant · curriculum and accreditation", "location": "New Delhi, India", "text": "I work with school leaders on academic planning. We agree on teaching and student outcomes before running the pilot."},
+        {"profile_url": "https://example.test/people/d", "name": "Test commenter D", "role": "Edtech founder", "organization": "Classroom assessment venture", "location": "Hyderabad, India", "text": "Our school learning platform starts with a single teaching team before rolling out to the entire campus."},
+        {"profile_url": "https://example.test/people/a", "name": "Test commenter A", "text": "We compare pilot results across campuses before committing to a joint rollout."},
+        {"profile_url": "https://example.test/people/i", "name": "Test commenter I", "role": "Software engineer · database infrastructure", "text": "Our product team uses a similar feedback survey for developer tools."}
+      ]
+    },
+    {
+      "url": "https://example.test/posts/school-buyer-map",
+      "author": "Test author C",
+      "date": "2026-11-21",
+      "text": "A buyer map for K12 B2B Sales often includes school leaders, trustees, and procurement teams. Who usually sponsors change from inside the school?",
+      "comment_count": 3,
+      "comments": [
+        {"profile_url": "https://example.test/people/e", "name": "Test commenter E", "role": "School partnerships manager", "organization": "Education partnerships team", "location": "Mumbai, India", "text": "I connect education vendors with principals and budget owners for school procurement."},
+        {"profile_url": "https://example.test/people/g", "name": "Test commenter G", "role": "Trustee and board chair", "organization": "Education trust", "text": "I serve on a board of governors that oversees school policy and governance."},
+        {"profile_url": "https://example.test/people/b", "name": "Test commenter B", "text": "A pilot sponsor can help teachers and administrators agree on a rollout."}
+      ]
+    },
+    {
+      "url": "https://example.test/posts/network-expansion",
+      "author": "Test author D",
+      "date": "2026-11-18",
+      "text": "Multi-campus adoption changes K12 B2B Sales. Regional teams need a clear implementation plan with consistent training for each campus.",
+      "comment_count": 3,
+      "comments": [
+        {"profile_url": "https://example.test/people/a", "name": "Test commenter A", "text": "My role involves coordinating shared teaching programs for several independent academies."},
+        {"profile_url": "https://example.test/people/c", "name": "Test commenter C", "text": "School leaders need guidance on staff development as they adopt a shared curriculum."},
+        {"profile_url": "https://example.test/people/j", "name": "Test commenter J", "role": "Regional education operator", "text": "I oversee program implementation for a portfolio of education institutions."}
+      ]
+    },
+    {
+      "url": "https://example.test/posts/school-partnerships",
+      "author": "Test author E",
+      "date": "2026-11-13",
+      "text": "What should teams starting in K12 B2B Sales learn from school partnerships? Shared outcomes often make the first conversation easier.",
+      "comment_count": 3,
+      "comments": [
+        {"profile_url": "https://example.test/people/e", "name": "Test commenter E", "text": "We bring product teams and school administrators together before discussing purchase approvals."},
+        {"profile_url": "https://example.test/people/d", "name": "Test commenter D", "text": "We co-design curriculum resources with teaching staff."},
+        {"profile_url": "https://example.test/people/f", "name": "Test commenter F", "text": "This also comes up in generic B2B sales pipeline planning."}
+      ]
+    },
+    {
+      "url": "https://example.test/posts/archived-workshop",
+      "author": "Test author F",
+      "date": "2026-10-22",
+      "text": "Workshop notes on K12 B2B Sales and early pilot planning.",
+      "comment_count": 0,
+      "comments": []
+    },
+    {
+      "url": "https://example.test/posts/teacher-development",
+      "author": "Test author G",
+      "date": "2026-11-29",
+      "text": "Teacher development starts with time for collaboration and mentorship.",
+      "comment_count": 1,
+      "comments": [
+        {"profile_url": "https://example.test/people/c", "name": "Test commenter C", "role": "Education consultant · curriculum and accreditation", "text": "We help headteachers develop training programs."}
+      ]
+    }
+  ]
+}

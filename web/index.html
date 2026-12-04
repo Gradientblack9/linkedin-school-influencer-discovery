@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find and rank commenters in the school education ecosystem.">
+  <title>School Influencer Discovery</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        EDXSO
+      </a>
+      <span id="dataset-status" class="dataset-status">Test dataset</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>School Influencer Discovery</h1>
+      <p>Find relevant posts and rank commenters by their fit for school outreach.</p>
+    </div>
+    <section class="search-panel" aria-label="Search settings">
+      <form id="search-form">
+        <label class="search-label" for="phrase">Search phrase</label>
+        <div class="search-row">
+          <div class="search-input">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="phrase" name="phrase" value="K12 B2B Sales" required maxlength="200">
+          </div>
+          <button id="search-button" class="primary-button" type="submit">Search</button>
+        </div>
+        <div class="source-row">
+          <span id="input-source">Using the bundled test dataset</span>
+          <div class="source-actions">
+            <label class="import-button" for="dataset">Import JSON</label>
+            <input type="file" id="dataset" class="file-input" accept=".json,application/json" aria-describedby="input-source">
+            <button type="button" class="text-button" id="reset-source" hidden>Use test data</button>
+          </div>
+        </div>
+      </form>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section id="results" aria-labelledby="results-title" aria-busy="true">
+      <div class="results-header">
+        <div>
+          <h2 id="results-title">Results</h2>
+          <p id="result-summary" aria-live="polite">Loading the test dataset…</p>
+        </div>
+        <div class="export-actions">
+          <button id="download-csv" type="button" disabled>Export CSV</button>
+          <button id="download-json" type="button" disabled>Export JSON</button>
+        </div>
+      </div>
+
+      <dl id="totals" class="totals" hidden>
+        <div><dt>Posts selected</dt><dd id="post-count">0</dd><dd id="matching-count" class="metric-note"></dd></div>
+        <div><dt>Comments reviewed</dt><dd id="comment-count">0</dd><dd id="coverage" class="metric-note"></dd></div>
+        <div><dt>Unique commenters</dt><dd id="people-count">0</dd><dd class="metric-note">Deduplicated by profile URL</dd></div>
+      </dl>
+
+      <div class="results-grid">
+        <section class="result-panel" aria-labelledby="people-title">
+          <div class="panel-header">
+            <h3 id="people-title">Ranked commenters</h3>
+            <span class="panel-note">Score / 100</span>
+          </div>
+          <ol id="people" class="result-list" role="list"></ol>
+          <p id="empty-people" class="empty" hidden>No commenters were available for these results.</p>
+        </section>
+        <section class="result-panel" aria-labelledby="posts-title">
+          <div class="panel-header">
+            <h3 id="posts-title">Source posts</h3>
+            <span class="panel-note">Newest first</span>
+          </div>
+          <ol id="posts" class="result-list" role="list"></ol>
+          <p id="empty-posts" class="empty" hidden>No posts matched this phrase.</p>
+        </section>
+      </div>
+    </section>
+
+    <details class="method">
+      <summary>How relevance is scored</summary>
+      <p>The model compares roles, organizations, and comments with examples of school outreach. Open a commenter’s details to see the evidence and source posts.</p>
+    </details>
+  </main>
+</body>
+</html>
